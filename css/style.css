@@ -96,6 +96,7 @@ code, pre {
 }
 /* ---------- Contact Section ---------- */
 #contact {
+   
     background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
                       url("../image/contact-bg.jpg");
     background-size: cover;
@@ -495,4 +496,18 @@ footer {
 
 footer p {
     margin: 0.25rem 0;
+}
+
+/* Lab 23 Part C: Contact links */
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.contact-links p {
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
 }
