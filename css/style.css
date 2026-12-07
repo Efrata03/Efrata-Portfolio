@@ -521,3 +521,29 @@ footer p {
 .project-grid .card {
     margin: 0;
 }
+/* Lab 24 Part B: Skills Grid */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    row-gap: 1rem;
+}
+/* Tools I Use Grid */
+.tools-grid {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    column-gap: 2rem;
+    row-gap: 0.5rem;
+}
+
+.tools-grid dt:first-child,
+.tools-grid dd:first-of-type {
+    font-weight: bold;
+    border-bottom: 2px solid #333;
+    padding-bottom: 0.5rem;
+}
+
+.tools-grid dd {
+    margin-left: 0;
+}
