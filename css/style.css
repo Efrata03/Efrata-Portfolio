@@ -382,16 +382,16 @@ Chapter 3 Part II
    ========================================== */ 
  
 /* ---------- Lab 21: Float and overflow ---------- */ 
-.screenshot { 
-    float: left; 
-    width: 45%; 
-    margin: 0 1.5rem 1rem 0;   /* space on the right and below, where the text is */ 
-} 
+.screenshot {
+    float: left;
+    width: 45%;
+    margin: 0 1.5rem 1rem 0;
+}
 .card h3,
 .card details {
     clear: both;
 }
 
 .card {
-    overflow: auto;
+   overflow: auto;
 }
