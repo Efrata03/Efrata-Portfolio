@@ -4,10 +4,10 @@
    ========================================== */
 
 /* Palette
-   Primary  #1f5fa8
+   Primary  var(--primary)
    Dark     #22313f
-   Accent   hsl(37, 91%, 55%)
-   Light    #f4f6f9
+   Accent   var(--accent)
+   Light    var(--bg)
 */
 /* ---------- Reset ---------- */
 * {
@@ -19,7 +19,7 @@ html {
 /* ---------- Base ---------- */
 body {
     margin:0;
-    background-color: #f4f6f9;
+    background-color: var(--bg);
     color: #22313f;
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
@@ -32,7 +32,7 @@ h1, h2, h3 {
 }
 
 h1 {
-    color: #1f5fa8;
+    color: var(--primary);
     font-size: 6vw;
     text-align: center;
     font-weight: 700;
@@ -40,14 +40,14 @@ h1 {
 }
 
 h2 {
-    color: rgb(31, 95, 168);
+    color: var(--primary);
     font-size: 1.8rem;
     text-transform: uppercase;
     letter-spacing: 2px;
 }
 
 h3 {
-    color: hsl(212, 69%, 39%);
+    color: var(--primary);
     font-size: 1.2rem;
 }
 
@@ -58,7 +58,7 @@ mark {
 
 /* ---------- Text Properties ---------- */
 a {
-    color: #1f5fa8;
+    color: var(--primary);
     text-decoration: none;
 }
 
@@ -79,7 +79,7 @@ code, pre {
 }
 
 .btn {
-    background-color: #1f5fa8;
+    background-color: var(--primary);
     color: white;
     font-family: inherit;
     font-size: 1rem;
@@ -133,7 +133,7 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
     font-family: inherit;
     font-size: 1rem;
 }
@@ -165,7 +165,7 @@ a[download]::before {
 /* ---------- Decorated headings ---------- */
 h2::before {
     content: "// ";
-    color: hsl(37, 91%, 55%);
+    color: var(--accent);
 }
 
 h2 + p::first-line {
@@ -173,7 +173,7 @@ h2 + p::first-line {
 }
 /* ---------- Link states ---------- */
 a:link {
-    color: #1f5fa8;
+    color: var(--primary);
 }
 
 a:visited {
@@ -249,7 +249,7 @@ nav a {
     display: inline-block;
     padding: 0.5rem 1rem;
     margin: 0.25rem;
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
 }
 /* ---------- Skill Labels ---------- */
 label[for^="lvl"] {
@@ -264,14 +264,14 @@ aside {
 }
 
 aside {
-    border-left: 6px solid hsl(37, 91%, 55%);
+    border-left: 6px solid var(--accent);
 }
 /* ---------- Project Cards ---------- */
 .card {
     padding: 1rem 1.5rem;
     margin: 1rem 0;
-    border: 1px solid #d5dde8;
-    border-left: 4px solid hsl(37, 91%, 55%);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
 }
 /* ---------- Responsive Media ---------- */
 .card img,
@@ -294,7 +294,7 @@ iframe {
 fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
-    border: 2px solid #d5dde8;
+    border: 2px solid var(--border);
 }
 /* ---------- Input Padding ---------- */
 input[type="text"],
@@ -313,7 +313,7 @@ table {
 }
 
 th, td {
-    border: 1px solid #c5d0de;
+    border: 1px solid var(--border);
     padding: 0.5rem 0.75rem;
 }
 
@@ -329,7 +329,7 @@ ul ul {
 /* ---------- Header ---------- */
 header {
     background-image: url("../image/pattern.png"),
-                      linear-gradient(135deg, #1f5fa8, #0b2d55);                 
+                      linear-gradient(135deg, var(--primary), var(--primary-dark));                 
     color: white;
 }
 /* ---------- Header Text and Navigation ---------- */
@@ -352,7 +352,7 @@ nav a:hover {
 }
 
 header .btn {
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     color: #22313f;
 }
 /* ---------- Aside Background ---------- */
@@ -407,7 +407,7 @@ pre {
 body > nav {
     position: sticky;
     top: 0;
-    background-color: #0b2d55;
+    background-color: var(--primary-dark);
     text-align: center;
     padding: 0.5rem;
 }
@@ -415,7 +415,7 @@ a.back-to-top {
     position: fixed;
     bottom: 1.5rem;
     right: 1.5rem;
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     color: #22313f;
     padding: 0.5rem 1rem;
     font-weight: 600;
@@ -428,7 +428,7 @@ a.back-to-top {
     position: absolute;
     top: 0.75rem;
     right: 0.75rem;
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     color: #22313f;
     font-size: 0.75rem;
     padding: 0.2rem 0.6rem;
@@ -455,7 +455,7 @@ a.back-to-top {
     max-width: 420px;
     padding: 2rem;
     background-color: white;
-    border: 1px solid #d5dde8;
+    border: 1px solid var(--border);
     text-align: center;
 }
 header {
@@ -509,7 +509,7 @@ footer p {
     margin: 0;
     padding: 0.4rem 0.8rem;
     background-color: white;
-    border: 1px solid #d5dde8;
+    border: 1px solid var(--border);
 }
 /* ---------- Lab 24: Grid ---------- */
 
