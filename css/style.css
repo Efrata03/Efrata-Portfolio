@@ -395,3 +395,10 @@ Chapter 3 Part II
 .card {
    overflow: auto;
 }
+/* ---------- Lab 21: Code overflow ---------- */
+pre {
+    background-color: #22313f;
+    color: #e4e9f0;
+    padding: 1rem;
+    overflow: auto;
+}
