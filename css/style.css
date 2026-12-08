@@ -557,3 +557,22 @@ footer p {
 .tools-grid dd {
     margin-left: 0;
 }
+/* ---------- Lab 26: Responsive Design ---------- */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+fieldset {
+    min-width: 0;
+}
+
+select,
+textarea {
+    max-width: 100%;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
